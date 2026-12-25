@@ -1,0 +1,92 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-25T06:14:30.788Z",
+  "product": {
+    "attributes": {
+      "品牌": "1",
+      "形状": "1",
+      "是否有专利": "否",
+      "是否跨境出口专供货源": "否",
+      "是否进口": "否",
+      "规格": "无规格",
+      "货号": "其他",
+      "适用容器规格": "其他",
+      "重量": "1",
+      "颜色": "耐热200℃可做菜罩【1个装】",
+      "风格": "现代简约",
+      "风格类型": "简约格调"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "品牌 1 是否进口 否 货号 其他 颜色 耐热200℃可做菜罩【1个装】 规格 无规格 是否跨境出口专供货源 否 风格 现代简约 是否有专利 否 形状 1 风格类型 简约格调 重量 1 适用容器规格 其他",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01UTx2lB3MziL3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FGsoNtq6MqD3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01aYXmuHeOCME3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01tn2kGrqbjmE3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01xGDenmE7E4J3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IGoS74Ew6SI3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01r7xGKQpuLUL3thOC_!!2222186168567-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01cDISfywULFK1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01kiXYRt4vx5L1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KwAv5hYvwzJ1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YZNwN6N0JBE1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016HVZq5ZHJYJ1chua_!!2222186168567-0-cib.jpg",
+      "https://img.alicdn.com/imgextra/i2/6000000006837/O1CN01DYdEcy20NP2PQrCPF_!!6000000006837-2-gg_dtc.png",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01m1HZigEAObC1chua_!!2222186168567-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01m1HZigEAObC1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01cDISfywULFK1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01kiXYRt4vx5L1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KwAv5hYvwzJ1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YZNwN6N0JBE1chua_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016HVZq5ZHJYJ1chua_!!2222186168567-0-cib.jpg",
+      "https://img.alicdn.com/imgextra/i2/6000000006837/O1CN01DYdEcy20NP2PQrCPF_!!6000000006837-2-gg_dtc.png",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01UTx2lB3MziL3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FGsoNtq6MqD3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01aYXmuHeOCME3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01tn2kGrqbjmE3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01xGDenmE7E4J3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IGoS74Ew6SI3thOC_!!2222186168567-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01r7xGKQpuLUL3thOC_!!2222186168567-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "weight": "1000g"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01m1HZigEAObC1chua_!!2222186168567-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "1094895606157",
+    "source_url": "https://detail.1688.com/offer/1094895606157.html",
+    "title": "微波炉防油罩耐高温防溅盖厨房热菜罩微波炉加热保温罩多层可叠加",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "无规格",
+          "颜色": "耐热200℃可做菜罩【1个装】"
+        },
+        "id": "dom:耐热200℃可做菜罩【1个装】 / 无规格",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01m1HZigEAObC1chua_!!2222186168567-0-cib.jpg",
+        "name": "耐热200℃可做菜罩【1个装】 / 无规格",
+        "platform_sku_id": "",
+        "price": "6.83"
+      }
+    ]
+  }
+}
