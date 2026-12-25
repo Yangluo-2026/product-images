@@ -1,0 +1,1434 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-25T07:27:37.430Z",
+  "product": {
+    "attributes": {
+      "主要下游平台": "ebay,亚马逊,wish,速卖通,独立站,LAZADA,其他",
+      "主要销售地区": "非洲,欧洲,南美,东南亚,北美,东北亚,中东,其他",
+      "产品上市时间": "2026年夏",
+      "产品质量等级": "一等品",
+      "产地": "义乌",
+      "使用方式": "冷冻",
+      "冰格": "冰块模具",
+      "加印LOGO": "可以",
+      "加工定制": "是",
+      "品牌": "深海王子",
+      "容量": "1杯（约250毫升）",
+      "尺寸": "/",
+      "是否有专利": "否",
+      "是否跨境出口专供货源": "是",
+      "是否进口": "否",
+      "有可授权的自有品牌": "否",
+      "材质安全等级": "食品级",
+      "特性": "硅胶分装盒",
+      "规格": "带盖,无盖",
+      "货号": "新款大冰格",
+      "适用场景": "商用,家庭,教学,工业制造",
+      "重量": "330g",
+      "颜色": "1格新款大冰格-蓝色,2格新款大冰格-蓝色,4格新款大冰格-蓝色,6格新款大冰格-蓝色,1格新款大冰格-绿色,2格新款大冰格-绿色,4格新款大冰格-绿色,6格新款大冰格-绿色,2格新款大冰格-灰蓝色,4格新款大冰格-灰蓝色,6格新款大冰格-灰蓝色,2格新款大冰格-黄色,4格新款大冰格-黄色,6格新款大冰格-黄色,2格新款大冰格-暖红色,4格新款大冰格-暖红色,6格新款大冰格-暖红色,2格新款大冰格-黑色,4格新款大冰格-黑色,6格新款大冰格-黑色,2格新款大冰格深蓝色,4格新款大冰格深蓝色,6格新款大冰格深蓝色,2格新款大冰格-豆绿,4格新款大冰格豆绿色,4格新款大冰格-灰色,2个装【2格新款大冰格-蓝色】,2个装【2格新款大冰格-绿色】,2个装【2格新款大冰格-灰蓝色】,2个装【2格新款大冰格-暖红色】,2个装【2格新款大冰格-黄色】,2个装【2格新款大冰格（蓝+绿）】,2个装【2格新款大冰格（蓝+灰蓝）】,2个装【4格新款大冰格-蓝色】,2个装【4格新款大冰格-绿色】,2个装【4格新款大冰格-灰蓝色】,2个装【4格新款大冰格-暖红色】,2个装【4格新款大冰格-黄色】,2个装【4格新款大冰格（蓝+绿）】,2个装【4格新款大冰格（蓝+灰蓝）】,3个装【2+4+6连新款大冰格-蓝色】,3个装【2+4+6连新款大冰格-绿色】,3个装【2+4+6连新款大冰格-灰蓝色】,3个装【2+4+6连新款大冰格-暖红色】,3个装【2+4+6连新款大冰格-黄色】,3个装【2+4+6连新款大冰格-黑色】,新款大冰格（组合装）,15连【黑色】方块冰格,4连【黑色】方块冰格,4连【黑色】冰球模具,6连【黑色】冰球模具,6连【黑色】方块冰格,8连【黑色】方块冰格,8连【黑色】冰球模具,4连【黑色】骷髅头冰格",
+      "风格": "现代简约"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "部分SKU未读到采购价，请核对并补填各自价格。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "品牌 深海王子 是否进口 否 货号 新款大冰格 产地 义乌 加印LOGO 可以 容量 1杯（约250毫升） 颜色 1格新款大冰格-蓝色,2格新款大冰格-蓝色,4格新款大冰格-蓝色,6格新款大冰格-蓝色,1格新款大冰格-绿色,2格新款大冰格-绿色,4格新款大冰格-绿色,6格新款大冰格-绿色,2格新款大冰格-灰蓝色,4格新款大冰格-灰蓝色,6格新款大冰格-灰蓝色,2格新款大冰格-黄色,4格新款大冰格-黄色,6格新款大冰格-黄色,2格新款大冰格-暖红色,4格新款大冰格-暖红色,6格新款大冰格-暖红色,2格新款大冰格-黑色,4格新款大冰格-黑色,6格新款大冰格-黑色,2格新款大冰格深蓝色,4格新款大冰格深蓝色,6格新款大冰格深蓝色,2格新款大冰格-豆绿,4格新款大冰格豆绿色,4格新款大冰格-灰色,2个装【2格新款大冰格-蓝色】,2个装【2格新款大冰格-绿色】,2个装【2格新款大冰格-灰蓝色】,2个装【2格新款大冰格-暖红色】,2个装【2格新款大冰格-黄色】,2个装【2格新款大冰格（蓝+绿）】,2个装【2格新款大冰格（蓝+灰蓝）】,2个装【4格新款大冰格-蓝色】,2个装【4格新款大冰格-绿色】,2个装【4格新款大冰格-灰蓝色】,2个装【4格新款大冰格-暖红色】,2个装【4格新款大冰格-黄色】,2个装【4格新款大冰格（蓝+绿）】,2个装【4格新款大冰格（蓝+灰蓝）】,3个装【2+4+6连新款大冰格-蓝色】,3个装【2+4+6连新款大冰格-绿色】,3个装【2+4+6连新款大冰格-灰蓝色】,3个装【2+4+6连新款大冰格-暖红色】,3个装【2+4+6连新款大冰格-黄色】,3个装【2+4+6连新款大冰格-黑色】,新款大冰格（组合装）,15连【黑色】方块冰格,4连【黑色】方块冰格,4连【黑色】冰球模具,6连【黑色】冰球模具,6连【黑色】方块冰格,8连【黑色】方块冰格,8连【黑色】冰球模具,4连【黑色】骷髅头冰格 产品上市时间 2026年夏 价格段 10-20元 加工定制 是 规格 带盖,无盖 主要下游平台 ebay,亚马逊,wish,速卖通,独立站,LAZADA,其他 主要销售地区 非洲,欧洲,南美,东南亚,北美,东北亚,中东,其他 有可授权的自有品牌 否 产品质量等级 一等品 是否跨境出口专供货源 是 风格 现代简约 是否有专利 否 特性 硅胶分装盒 适用场景 商用,家庭,教学,工业制造 重量 330g 1 制冰模具 冰格 冰块模具 尺寸 / 使用方式 冷冻 材质安全等级 食品级",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01EKyBYg1hVfUG9wUCB_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IDMd9yOC6uB1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN014NeMSlytCsL1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01ZiERy4ytplB1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01hV0FSD1hVfU3FfwmQ_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01oy9cQhhIjBF1bRxb_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN010x4Og4epJdE1bRmE_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KdSYWQzqJvL1bRyp_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01cVIogAWGhCE1bRyp_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012y06wpR8bNB1bRxw_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01PmQVzebaMrE1bRxq_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01H3QOUYf52vG1bRxd_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN011daT5MevKOJ1bRwt_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01nClOoIssfzG1bRxC_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01b1pvNHUWFKG1bRvM_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01RhvuBFtecJF1bRrj_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KzvOWUkG2wE1bRx3_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01CUTJH5DKExI1bRxG_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01WgCjCDOA0YI1bRuh_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01e37mtU1hVfUmQkm9p_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01NkyQ1z1hVfUo7t7mO_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN018jobcQ1hVfU5NKjo6_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01zaWjZ61hVfU5HHxvF_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Qb2T8e1hVfU5ZfGh7_!!2206510034283-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01iey09V9QkuI1chua_!!2206510034283-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01lc7R7StM1dB1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01r3Os0BPUsFK1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IQHquRVNepE1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01iey09V9QkuI1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01EKyBYg1hVfUG9wUCB_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IDMd9yOC6uB1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN014NeMSlytCsL1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01ZiERy4ytplB1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01hV0FSD1hVfU3FfwmQ_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01oy9cQhhIjBF1bRxb_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN010x4Og4epJdE1bRmE_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KdSYWQzqJvL1bRyp_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01cVIogAWGhCE1bRyp_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012y06wpR8bNB1bRxw_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01PmQVzebaMrE1bRxq_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01H3QOUYf52vG1bRxd_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN011daT5MevKOJ1bRwt_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01nClOoIssfzG1bRxC_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01b1pvNHUWFKG1bRvM_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01RhvuBFtecJF1bRrj_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KzvOWUkG2wE1bRx3_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01CUTJH5DKExI1bRxG_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01WgCjCDOA0YI1bRuh_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01e37mtU1hVfUmQkm9p_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01NkyQ1z1hVfUo7t7mO_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN018jobcQ1hVfU5NKjo6_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01zaWjZ61hVfU5HHxvF_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Qb2T8e1hVfU5ZfGh7_!!2206510034283-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "1格新款大冰格-蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "175g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "1格新款大冰格-蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "120g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "205g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "327g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "365g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "1格新款大冰格-绿色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "175g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "1格新款大冰格-绿色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "120g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-绿色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-绿色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "205g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-绿色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "330g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-绿色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-绿色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "365g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-绿色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-灰蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-灰蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "205g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-灰蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "330g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-灰蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-灰蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "365g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-灰蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-黄色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-黄色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "205g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-黄色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "330g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-黄色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-黄色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "365g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-黄色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-暖红色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-暖红色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "205g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-暖红色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "330g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-暖红色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-暖红色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "365g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-暖红色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-黑色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-黑色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "205g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-黑色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "330g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-黑色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-黑色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "366g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格-黑色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "286g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格深蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格深蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "205g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格深蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "330g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格深蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格深蓝色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "365g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6格新款大冰格深蓝色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-豆绿 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "285g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2格新款大冰格-豆绿 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "205g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格豆绿色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "330g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格豆绿色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-灰色 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "330g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4格新款大冰格-灰色 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "5.50cm",
+          "weight": "250g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-蓝色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "570g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-蓝色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "450g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-绿色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "570g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-绿色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "450g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-灰蓝色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "570g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-灰蓝色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "450g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-暖红色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "570g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-暖红色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "450g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-黄色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "570g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格-黄色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "450g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格（蓝+绿）】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "570g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格（蓝+绿）】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "450g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格（蓝+灰蓝）】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "570g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【2格新款大冰格（蓝+灰蓝）】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "450g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-蓝色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "660g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-蓝色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "540g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-绿色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "660g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-绿色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "540g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-灰蓝色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "660g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-灰蓝色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "540g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-暖红色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "660g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-暖红色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "540g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-黄色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "660g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格-黄色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "540g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格（蓝+绿）】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "660g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格（蓝+绿）】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "540g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格（蓝+灰蓝）】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "660g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "2个装【4格新款大冰格（蓝+灰蓝）】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "11cm",
+          "weight": "540g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-蓝色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "975g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-蓝色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "795g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-绿色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "975g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-绿色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "795g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-灰蓝色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "975g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-灰蓝色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "795g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-暖红色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "975g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-暖红色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "795g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-黄色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "975g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-黄色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "795g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-黑色】 / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "975g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "3个装【2+4+6连新款大冰格-黑色】 / 无盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "795g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "新款大冰格（组合装） / 带盖",
+        "values": {
+          "depth": "29cm",
+          "height": "16.50cm",
+          "weight": "975g",
+          "width": "13cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "15连【黑色】方块冰格 / 带盖",
+        "values": {
+          "depth": "18.50cm",
+          "height": "3cm",
+          "weight": "175g",
+          "width": "11.70cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "15连【黑色】方块冰格 / 无盖",
+        "values": {
+          "depth": "18.50cm",
+          "height": "3cm",
+          "weight": "175g",
+          "width": "11.70cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4连【黑色】方块冰格 / 带盖",
+        "values": {
+          "depth": "11.50cm",
+          "height": "5cm",
+          "weight": "110g",
+          "width": "11.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4连【黑色】方块冰格 / 无盖",
+        "values": {
+          "depth": "11.50cm",
+          "height": "5cm",
+          "weight": "110g",
+          "width": "11.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4连【黑色】冰球模具 / 带盖",
+        "values": {
+          "depth": "12.50cm",
+          "height": "5cm",
+          "weight": "110g",
+          "width": "12.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6连【黑色】冰球模具 / 带盖",
+        "values": {
+          "depth": "18.50cm",
+          "height": "5cm",
+          "weight": "185g",
+          "width": "12.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6连【黑色】方块冰格 / 带盖",
+        "values": {
+          "depth": "16.50cm",
+          "height": "5cm",
+          "weight": "145g",
+          "width": "11.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "6连【黑色】方块冰格 / 无盖",
+        "values": {
+          "depth": "16.50cm",
+          "height": "5cm",
+          "weight": "145g",
+          "width": "11.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "8连【黑色】方块冰格 / 带盖",
+        "values": {
+          "depth": "21.50cm",
+          "height": "5cm",
+          "weight": "210g",
+          "width": "11.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "8连【黑色】方块冰格 / 无盖",
+        "values": {
+          "depth": "21.50cm",
+          "height": "5cm",
+          "weight": "210g",
+          "width": "11.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "8连【黑色】冰球模具 / 带盖",
+        "values": {
+          "depth": "23.50cm",
+          "height": "5cm",
+          "weight": "215g",
+          "width": "12.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "4连【黑色】骷髅头冰格 / 带盖",
+        "values": {
+          "depth": "12.50cm",
+          "height": "5cm",
+          "weight": "100g",
+          "width": "8.50cm"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_capture": {
+      "colors": [
+        "4格新款大冰格-蓝色 1",
+        "4格新款大冰格-绿色 1",
+        "4格新款大冰格-灰蓝色 1",
+        "4格新款大冰格-黄色 1"
+      ],
+      "dimension_label": "规格",
+      "option_label": "颜色",
+      "options": [
+        "4格新款大冰格-蓝色 1",
+        "4格新款大冰格-绿色 1",
+        "4格新款大冰格-灰蓝色 1",
+        "4格新款大冰格-黄色 1"
+      ]
+    },
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01lc7R7StM1dB1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01r3Os0BPUsFK1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IQHquRVNepE1chua_!!2206510034283-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01iey09V9QkuI1chua_!!2206510034283-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "1093983322453",
+    "source_url": "https://detail.1688.com/offer/1093983322453.html",
+    "title": "新硅胶冰格模具长条大冰块制冰火锅底料高汤辅食盒带盖汤冻分装盒",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "带盖",
+          "颜色": "4格新款大冰格-蓝色 1"
+        },
+        "id": "dom:4格新款大冰格-蓝色 1 / 带盖",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01lc7R7StM1dB1chua_!!2206510034283-0-cib.jpg",
+        "name": "4格新款大冰格-蓝色 1 / 带盖",
+        "platform_sku_id": "",
+        "price": "8.97"
+      },
+      {
+        "attributes": {
+          "规格": "带盖",
+          "颜色": "4格新款大冰格-绿色 1"
+        },
+        "id": "dom:4格新款大冰格-绿色 1 / 带盖",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01r3Os0BPUsFK1chua_!!2206510034283-0-cib.jpg",
+        "name": "4格新款大冰格-绿色 1 / 带盖",
+        "platform_sku_id": "",
+        "price": "8.97"
+      },
+      {
+        "attributes": {
+          "规格": "带盖",
+          "颜色": "4格新款大冰格-灰蓝色 1"
+        },
+        "id": "dom:4格新款大冰格-灰蓝色 1 / 带盖",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01IQHquRVNepE1chua_!!2206510034283-0-cib.jpg",
+        "name": "4格新款大冰格-灰蓝色 1 / 带盖",
+        "platform_sku_id": "",
+        "price": "8.97"
+      },
+      {
+        "attributes": {
+          "规格": "带盖",
+          "颜色": "4格新款大冰格-黄色 1"
+        },
+        "id": "dom:4格新款大冰格-黄色 1 / 带盖",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01iey09V9QkuI1chua_!!2206510034283-0-cib.jpg",
+        "name": "4格新款大冰格-黄色 1 / 带盖",
+        "platform_sku_id": "",
+        "price": "8.97"
+      }
+    ]
+  }
+}
