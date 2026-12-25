@@ -1,0 +1,102 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-25T03:06:42.586Z",
+  "product": {
+    "attributes": {
+      "产品上市时间": "2017年春",
+      "产品质量等级": "优等品",
+      "加印LOGO": "可以",
+      "加工定制": "是",
+      "是否有专利": "无",
+      "是否跨境出口专供货源": "否",
+      "版权": "无",
+      "规格": "小号不锈钢肉丸夹,大号不锈钢肉丸夹",
+      "货号": "AL65298803132",
+      "颜色": "opp袋装",
+      "风格": "现代简约"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "部分SKU未读到采购价，请核对并补填各自价格。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "货号 AL65298803132 价格段 5-10元 是否有专利 无 规格 小号不锈钢肉丸夹,大号不锈钢肉丸夹 是否跨境出口专供货源 否 风格 现代简约 版权 无 加工定制 是 加印LOGO 可以 产品上市时间 2017年春 产品质量等级 优等品 颜色 opp袋装",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01SagVCX1aIeggCN6dK_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016h394b1aIegiJiiyX_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01BoF19Q1aIeglMmGr8_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Topqru1aIegiqJjzO_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01PIAxj51aIeggDjyCN_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016MYAQH1aIegiJhv4A_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01AGOH721aIegdgrOG9_!!2216846353307-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01wpca3R1aIegeGTZvQ_!!2216846353307-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01wpca3R1aIegeGTZvQ_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01a9xLNY1aIeglMkSY9_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01SagVCX1aIeggCN6dK_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016h394b1aIegiJiiyX_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01BoF19Q1aIeglMmGr8_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Topqru1aIegiqJjzO_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01PIAxj51aIeggDjyCN_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016MYAQH1aIegiJhv4A_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01AGOH721aIegdgrOG9_!!2216846353307-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "weight": "150g"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_capture": {
+      "colors": [],
+      "dimension_label": "颜色",
+      "option_label": "规格",
+      "options": [
+        "小号不锈钢肉丸夹",
+        "大号不锈钢肉丸夹"
+      ]
+    },
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01wpca3R1aIegeGTZvQ_!!2216846353307-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01a9xLNY1aIeglMkSY9_!!2216846353307-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "749072420560",
+    "source_url": "https://detail.1688.com/offer/749072420560.html",
+    "title": "不锈钢肉丸夹肉丸子制作器家用厨房器捏肉圆汆丸小工具饭团模具",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "小号不锈钢肉丸夹",
+          "颜色": "opp袋装"
+        },
+        "id": "dom:小号不锈钢肉丸夹 / opp袋装",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01wpca3R1aIegeGTZvQ_!!2216846353307-0-cib.jpg",
+        "name": "小号不锈钢肉丸夹 / opp袋装",
+        "platform_sku_id": "",
+        "price": "1.65"
+      },
+      {
+        "attributes": {
+          "规格": "大号不锈钢肉丸夹",
+          "颜色": "opp袋装"
+        },
+        "id": "dom:大号不锈钢肉丸夹 / opp袋装",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01a9xLNY1aIeglMkSY9_!!2216846353307-0-cib.jpg",
+        "name": "大号不锈钢肉丸夹 / opp袋装",
+        "platform_sku_id": "",
+        "price": "1.87"
+      }
+    ]
+  }
+}
