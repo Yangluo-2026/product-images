@@ -1,0 +1,94 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-26T07:21:35.668Z",
+  "product": {
+    "attributes": {
+      "是否有专利": "否",
+      "是否跨境出口专供货源": "否",
+      "有可授权的自有品牌": "否",
+      "材质": "PP",
+      "规格": "透明包包子模具",
+      "货号": "24052708",
+      "颜色": "透明",
+      "风格": "轻奢"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "货号 24052708 材质 PP 是否跨境出口专供货源 否 风格 轻奢 是否有专利 否 有可授权的自有品牌 否 规格 透明包包子模具 颜色 透明",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01u848tW1PcqcjkX0M5_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KIiO1O1PcqcjwqYlQ_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FVYbHS1PcqckCIZQp_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01JeXTkq1Pcqck3EltS_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01bRIQuD1PcqcjhoOTX_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FqfYrl1PcqcjyZTTH_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rpO0uj1PcqcjoJl8u_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016MYJEM1Pcqck0V5vd_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01m2vxqv1Pcqcjye5a5_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01I1ZW8L1PcqcjkWbPM_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN011A6aVR1Pcqck0SXw7_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012mbWhJ1PcqcjwqpP8_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Lkj4Ba1PcqcjwrhS4_!!2221510071862-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01sQWse61PcqcjoLIkC_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01OBh7Jr1Pcqcjvqo4n_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01npCl5q1PcqcjoODKA_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN019bSsEM1PcqcjoNoNS_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01OitVaL1PcqcjoKQgn_!!2221510071862-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01sQWse61PcqcjoLIkC_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01OBh7Jr1Pcqcjvqo4n_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01npCl5q1PcqcjoODKA_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN019bSsEM1PcqcjoNoNS_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01OitVaL1PcqcjoKQgn_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01u848tW1PcqcjkX0M5_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KIiO1O1PcqcjwqYlQ_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FVYbHS1PcqckCIZQp_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01JeXTkq1Pcqck3EltS_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01bRIQuD1PcqcjhoOTX_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FqfYrl1PcqcjyZTTH_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rpO0uj1PcqcjoJl8u_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN016MYJEM1Pcqck0V5vd_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01m2vxqv1Pcqcjye5a5_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01I1ZW8L1PcqcjkWbPM_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN011A6aVR1Pcqck0SXw7_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012mbWhJ1PcqcjwqpP8_!!2221510071862-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Lkj4Ba1PcqcjwrhS4_!!2221510071862-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "weight": "120g"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_image_urls": [],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "1062069321678",
+    "source_url": "https://detail.1688.com/offer/1062069321678.html",
+    "title": "家用包子模具加深大号凹底豆沙包馒头模具食品级南瓜紫薯面食模子",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "透明包包子模具 5",
+          "颜色": "透明"
+        },
+        "id": "dom:透明包包子模具 5 / 透明",
+        "image_url": "",
+        "name": "透明包包子模具 5 / 透明",
+        "platform_sku_id": "",
+        "price": "0.45"
+      }
+    ]
+  }
+}
