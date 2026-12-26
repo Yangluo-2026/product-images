@@ -1,0 +1,1047 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-26T02:26:34.142Z",
+  "product": {
+    "attributes": {
+      "产地": "浙江",
+      "品牌": "追梦兔",
+      "塑料品种": "PVC",
+      "尺寸": "小号18x10x20CM,小小号13*7*15CM,中号23x12x27CM,大号25x14.5x28CM,大手柄小号20*18*10cm",
+      "日生产量": "10000",
+      "材质": "pvc透明袋",
+      "纯料与再生料比例": "100",
+      "误差": "0.2（mm）",
+      "货号": "手提袋",
+      "颜色": "白色,米色,粉色,紫色,绿色,棕色,蓝色,黑色,大红色,枣红色,香槟色,圆形 白色,圆形 枣红色"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "部分SKU未读到采购价，请核对并补填各自价格。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "产地 浙江 货号 手提袋 日生产量 10000 品牌 追梦兔 误差 0.2（mm） 颜色 白色,米色,粉色,紫色,绿色,棕色,蓝色,黑色,大红色,枣红色,香槟色,圆形 白色,圆形 枣红色 尺寸 小号18x10x20CM,小小号13*7*15CM,中号23x12x27CM,大号25x14.5x28CM,大手柄小号20*18*10cm 材质 pvc透明袋 塑料品种 PVC 纯料与再生料比例 100",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01sTPDm91L2QILxH3Cw_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01CL1dtz1L2QNyLtf6L_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KytSA81L2QLn49vw8_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01DHKL2W1L2QMLIoAoZ_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012Ecx7M1L2QM9RjE5g_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01VOpe0x1Bs2tsYDM7I_!!0-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Mppp4h1L2QIHtkbLp_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01ndumlZ1L2QIDIeVQf_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01RKuWJe1L2QIEkdubZ_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01vZgRDL1L2QIMG9Txl_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01w2qtAK1L2QILL62IJ_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01jXpOhe1L2QIQFBwCi_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dXNBib1L2QIHmviYK_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01eIbYxs1L2QIIZaCrY_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dS3Sbl1L2QIEkcAVv_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01pv8Zb51L2QIQFB8N6_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01zFwEJq1L2QIHmxGAr_!!2214667661241-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01z5GlVe1L2QQCLLEGk_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN014YZsgi1L2QKzfDJGv_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN015IVfQ71L2QSST8ZPB_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01le2T6M1L2QINw5uhW_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01X7oXfL1L2QIN1vSCA_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN010a6Gtx1L2QSvzH1Qc_!!2214667661241-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN010a6Gtx1L2QSvzH1Qc_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01gxAJgR1L2QSzozT80_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN013hIzsn1L2QSyJNDd1_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01w1HtH51L2QSzp14xd_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01z5GlVe1L2QQCLLEGk_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN014YZsgi1L2QKzfDJGv_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN015IVfQ71L2QSST8ZPB_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01le2T6M1L2QINw5uhW_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01X7oXfL1L2QIN1vSCA_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01sTPDm91L2QILxH3Cw_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01CL1dtz1L2QNyLtf6L_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01KytSA81L2QLn49vw8_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01DHKL2W1L2QMLIoAoZ_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012Ecx7M1L2QM9RjE5g_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01VOpe0x1Bs2tsYDM7I_!!0-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Mppp4h1L2QIHtkbLp_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01ndumlZ1L2QIDIeVQf_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01RKuWJe1L2QIEkdubZ_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01vZgRDL1L2QIMG9Txl_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01w2qtAK1L2QILL62IJ_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01jXpOhe1L2QIQFBwCi_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dXNBib1L2QIHmviYK_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01eIbYxs1L2QIIZaCrY_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dS3Sbl1L2QIEkcAVv_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01pv8Zb51L2QIQFB8N6_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01zFwEJq1L2QIHmxGAr_!!2214667661241-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "13cm",
+          "height": "15cm",
+          "weight": "30g",
+          "width": "7cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "50g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "22cm",
+          "height": "27cm",
+          "weight": "90g",
+          "width": "12cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "25cm",
+          "height": "28cm",
+          "weight": "110g",
+          "width": "14cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "18cm",
+          "height": "20cm",
+          "weight": "70g",
+          "width": "10cm"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_capture": {
+      "colors": [
+        "白色",
+        "米色",
+        "粉色",
+        "蓝色"
+      ],
+      "dimension_label": "尺寸",
+      "option_label": "颜色",
+      "options": [
+        "白色",
+        "米色",
+        "粉色",
+        "蓝色"
+      ]
+    },
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN010a6Gtx1L2QSvzH1Qc_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01gxAJgR1L2QSzozT80_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN013hIzsn1L2QSyJNDd1_!!2214667661241-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01w1HtH51L2QSzp14xd_!!2214667661241-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "682190460438",
+    "source_url": "https://detail.1688.com/offer/682190460438.html",
+    "title": "网红礼品袋透明手提ins礼物伴手礼袋子PVC婚礼喜糖塑料袋包装批发",
+    "variants": [
+      {
+        "attributes": {
+          "尺寸": "小小号13*7*15CM",
+          "颜色": "白色"
+        },
+        "id": "dom:白色 / 小小号13*7*15CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN010a6Gtx1L2QSvzH1Qc_!!2214667661241-0-cib.jpg",
+        "name": "白色 / 小小号13*7*15CM",
+        "platform_sku_id": "",
+        "price": "0.14"
+      },
+      {
+        "attributes": {
+          "尺寸": "小号18x10x20CM",
+          "颜色": "白色"
+        },
+        "id": "dom:白色 / 小号18x10x20CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN010a6Gtx1L2QSvzH1Qc_!!2214667661241-0-cib.jpg",
+        "name": "白色 / 小号18x10x20CM",
+        "platform_sku_id": "",
+        "price": "0.17"
+      },
+      {
+        "attributes": {
+          "尺寸": "中号23x12x27CM",
+          "颜色": "白色"
+        },
+        "id": "dom:白色 / 中号23x12x27CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN010a6Gtx1L2QSvzH1Qc_!!2214667661241-0-cib.jpg",
+        "name": "白色 / 中号23x12x27CM",
+        "platform_sku_id": "",
+        "price": "0.25"
+      },
+      {
+        "attributes": {
+          "尺寸": "大号25x14.5x28CM",
+          "颜色": "白色"
+        },
+        "id": "dom:白色 / 大号25x14.5x28CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN010a6Gtx1L2QSvzH1Qc_!!2214667661241-0-cib.jpg",
+        "name": "白色 / 大号25x14.5x28CM",
+        "platform_sku_id": "",
+        "price": "0.27"
+      },
+      {
+        "attributes": {
+          "尺寸": "大手柄小号20*18*10cm",
+          "颜色": "白色"
+        },
+        "id": "dom:白色 / 大手柄小号20*18*10cm",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN010a6Gtx1L2QSvzH1Qc_!!2214667661241-0-cib.jpg",
+        "name": "白色 / 大手柄小号20*18*10cm",
+        "platform_sku_id": "",
+        "price": "0.2"
+      },
+      {
+        "attributes": {
+          "尺寸": "小小号13*7*15CM",
+          "颜色": "米色"
+        },
+        "id": "dom:米色 / 小小号13*7*15CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01gxAJgR1L2QSzozT80_!!2214667661241-0-cib.jpg",
+        "name": "米色 / 小小号13*7*15CM",
+        "platform_sku_id": "",
+        "price": "0.14"
+      },
+      {
+        "attributes": {
+          "尺寸": "小号18x10x20CM",
+          "颜色": "米色"
+        },
+        "id": "dom:米色 / 小号18x10x20CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01gxAJgR1L2QSzozT80_!!2214667661241-0-cib.jpg",
+        "name": "米色 / 小号18x10x20CM",
+        "platform_sku_id": "",
+        "price": "0.17"
+      },
+      {
+        "attributes": {
+          "尺寸": "中号23x12x27CM",
+          "颜色": "米色"
+        },
+        "id": "dom:米色 / 中号23x12x27CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01gxAJgR1L2QSzozT80_!!2214667661241-0-cib.jpg",
+        "name": "米色 / 中号23x12x27CM",
+        "platform_sku_id": "",
+        "price": "0.25"
+      },
+      {
+        "attributes": {
+          "尺寸": "大号25x14.5x28CM",
+          "颜色": "米色"
+        },
+        "id": "dom:米色 / 大号25x14.5x28CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01gxAJgR1L2QSzozT80_!!2214667661241-0-cib.jpg",
+        "name": "米色 / 大号25x14.5x28CM",
+        "platform_sku_id": "",
+        "price": "0.27"
+      },
+      {
+        "attributes": {
+          "尺寸": "大手柄小号20*18*10cm",
+          "颜色": "米色"
+        },
+        "id": "dom:米色 / 大手柄小号20*18*10cm",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01gxAJgR1L2QSzozT80_!!2214667661241-0-cib.jpg",
+        "name": "米色 / 大手柄小号20*18*10cm",
+        "platform_sku_id": "",
+        "price": "0.2"
+      },
+      {
+        "attributes": {
+          "尺寸": "小小号13*7*15CM",
+          "颜色": "粉色"
+        },
+        "id": "dom:粉色 / 小小号13*7*15CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN013hIzsn1L2QSyJNDd1_!!2214667661241-0-cib.jpg",
+        "name": "粉色 / 小小号13*7*15CM",
+        "platform_sku_id": "",
+        "price": "0.14"
+      },
+      {
+        "attributes": {
+          "尺寸": "小号18x10x20CM",
+          "颜色": "粉色"
+        },
+        "id": "dom:粉色 / 小号18x10x20CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN013hIzsn1L2QSyJNDd1_!!2214667661241-0-cib.jpg",
+        "name": "粉色 / 小号18x10x20CM",
+        "platform_sku_id": "",
+        "price": "0.17"
+      },
+      {
+        "attributes": {
+          "尺寸": "中号23x12x27CM",
+          "颜色": "粉色"
+        },
+        "id": "dom:粉色 / 中号23x12x27CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN013hIzsn1L2QSyJNDd1_!!2214667661241-0-cib.jpg",
+        "name": "粉色 / 中号23x12x27CM",
+        "platform_sku_id": "",
+        "price": "0.25"
+      },
+      {
+        "attributes": {
+          "尺寸": "大号25x14.5x28CM",
+          "颜色": "粉色"
+        },
+        "id": "dom:粉色 / 大号25x14.5x28CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN013hIzsn1L2QSyJNDd1_!!2214667661241-0-cib.jpg",
+        "name": "粉色 / 大号25x14.5x28CM",
+        "platform_sku_id": "",
+        "price": "0.27"
+      },
+      {
+        "attributes": {
+          "尺寸": "大手柄小号20*18*10cm",
+          "颜色": "粉色"
+        },
+        "id": "dom:粉色 / 大手柄小号20*18*10cm",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN013hIzsn1L2QSyJNDd1_!!2214667661241-0-cib.jpg",
+        "name": "粉色 / 大手柄小号20*18*10cm",
+        "platform_sku_id": "",
+        "price": "0.2"
+      },
+      {
+        "attributes": {
+          "尺寸": "小小号13*7*15CM",
+          "颜色": "蓝色"
+        },
+        "id": "dom:蓝色 / 小小号13*7*15CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01w1HtH51L2QSzp14xd_!!2214667661241-0-cib.jpg",
+        "name": "蓝色 / 小小号13*7*15CM",
+        "platform_sku_id": "",
+        "price": "0.14"
+      },
+      {
+        "attributes": {
+          "尺寸": "小号18x10x20CM",
+          "颜色": "蓝色"
+        },
+        "id": "dom:蓝色 / 小号18x10x20CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01w1HtH51L2QSzp14xd_!!2214667661241-0-cib.jpg",
+        "name": "蓝色 / 小号18x10x20CM",
+        "platform_sku_id": "",
+        "price": "0.17"
+      },
+      {
+        "attributes": {
+          "尺寸": "中号23x12x27CM",
+          "颜色": "蓝色"
+        },
+        "id": "dom:蓝色 / 中号23x12x27CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01w1HtH51L2QSzp14xd_!!2214667661241-0-cib.jpg",
+        "name": "蓝色 / 中号23x12x27CM",
+        "platform_sku_id": "",
+        "price": "0.25"
+      },
+      {
+        "attributes": {
+          "尺寸": "大号25x14.5x28CM",
+          "颜色": "蓝色"
+        },
+        "id": "dom:蓝色 / 大号25x14.5x28CM",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01w1HtH51L2QSzp14xd_!!2214667661241-0-cib.jpg",
+        "name": "蓝色 / 大号25x14.5x28CM",
+        "platform_sku_id": "",
+        "price": "0.27"
+      },
+      {
+        "attributes": {
+          "尺寸": "大手柄小号20*18*10cm",
+          "颜色": "蓝色"
+        },
+        "id": "dom:蓝色 / 大手柄小号20*18*10cm",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01w1HtH51L2QSzp14xd_!!2214667661241-0-cib.jpg",
+        "name": "蓝色 / 大手柄小号20*18*10cm",
+        "platform_sku_id": "",
+        "price": "0.2"
+      }
+    ]
+  }
+}
