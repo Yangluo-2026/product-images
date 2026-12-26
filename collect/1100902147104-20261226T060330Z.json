@@ -1,0 +1,127 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-26T06:03:30.818Z",
+  "product": {
+    "attributes": {
+      "主要下游平台": "wish,亚马逊,速卖通,LAZADA,wish/虾皮/抖音/亚马逊/拼多多/独立站/速卖通/LAZADA/ebay,ebay,Temu",
+      "主要销售地区": "东南亚,欧洲,中东,北美",
+      "产地": "中国",
+      "原产国/地区": "中国",
+      "品牌": "苏小袋",
+      "工艺": "柔板印刷",
+      "日生产量": "500000",
+      "是否与食品接触": "否",
+      "是否可印logo": "是",
+      "是否可降解": "是",
+      "是否跨境出口专供货源": "是",
+      "有可授权的自有品牌": "是",
+      "适用送礼场合": "婚庆,生日,节日,乔迁,展销会,广告促销,员工福利,周年庆"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "部分SKU未读到采购价，请核对并补填各自价格。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "产地 中国 原产国/地区 中国 工艺 柔板印刷 品牌 苏小袋 日生产量 500000 适用送礼场合 婚庆,生日,节日,乔迁,展销会,广告促销,员工福利,周年庆 主要下游平台 wish,亚马逊,速卖通,LAZADA,wish/虾皮/抖音/亚马逊/拼多多/独立站/速卖通/LAZADA/ebay,ebay,Temu 主要销售地区 东南亚,欧洲,中东,北美 有可授权的自有品牌 是 是否跨境出口专供货源 是 是否可降解 是 是否可印logo 是 是否与食品接触 否",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01bGTZTZ0hr8K1WPkb_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Zn69j6cFBII1WPso_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN0109wkkqLIroG1WPps_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01SnwLHHqAbEI1WPmA_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Iiu0NmPqM4L1WPk9_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01qklDPhF0wOL1WPfs_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012tmhQiw7qVB1WPmk_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01G2b7QfnuCGI1WPgJ_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Cf33jmL9qnK1WPid_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01iZBGg3uWOSI1WPpE_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN010YVCvwJrZWJ1WPr6_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01UaEYvdrOzOF1WPqg_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01XQMiUlhPhhL1WPq0_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01tJy0cfWbJeF1WPlN_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01jRLfbny92fG1WQ2n_!!2926964233-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01hSOmT9lkOZH24uCu_!!2926964233-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01VzvCSwSHSEB1chua_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01pKDKthfDyDB1chua_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01hSOmT9lkOZH24uCu_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01bGTZTZ0hr8K1WPkb_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Zn69j6cFBII1WPso_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN0109wkkqLIroG1WPps_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01SnwLHHqAbEI1WPmA_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Iiu0NmPqM4L1WPk9_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01qklDPhF0wOL1WPfs_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012tmhQiw7qVB1WPmk_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01G2b7QfnuCGI1WPgJ_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Cf33jmL9qnK1WPid_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01iZBGg3uWOSI1WPpE_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN010YVCvwJrZWJ1WPr6_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01UaEYvdrOzOF1WPqg_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01XQMiUlhPhhL1WPq0_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01tJy0cfWbJeF1WPlN_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01jRLfbny92fG1WQ2n_!!2926964233-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "26cm",
+          "height": "0.20cm",
+          "weight": "60g",
+          "width": "32cm"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_capture": {
+      "colors": [
+        "玫瑰金组合：A+卡片信封",
+        "玫瑰金组合：B+卡片信封"
+      ],
+      "dimension_label": "规格",
+      "option_label": "颜色",
+      "options": [
+        "玫瑰金组合：A+卡片信封",
+        "玫瑰金组合：B+卡片信封"
+      ]
+    },
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01VzvCSwSHSEB1chua_!!2926964233-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01pKDKthfDyDB1chua_!!2926964233-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "1100902147104",
+    "source_url": "https://detail.1688.com/offer/1100902147104.html",
+    "title": "跨境亚马逊纸袋礼品袋购物袋白卡手提袋派对生日礼物礼品手提袋",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "21*27*11cm（每个袋子配2张雪梨纸）",
+          "颜色": "玫瑰金组合：A+卡片信封"
+        },
+        "id": "dom:玫瑰金组合：A+卡片信封 / 21*27*11cm（每个袋子配2张雪梨纸）",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01VzvCSwSHSEB1chua_!!2926964233-0-cib.jpg",
+        "name": "玫瑰金组合：A+卡片信封 / 21*27*11cm（每个袋子配2张雪梨纸）",
+        "platform_sku_id": "",
+        "price": "1.38"
+      },
+      {
+        "attributes": {
+          "规格": "21*27*11cm（每个袋子配2张雪梨纸）",
+          "颜色": "玫瑰金组合：B+卡片信封"
+        },
+        "id": "dom:玫瑰金组合：B+卡片信封 / 21*27*11cm（每个袋子配2张雪梨纸）",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01pKDKthfDyDB1chua_!!2926964233-0-cib.jpg",
+        "name": "玫瑰金组合：B+卡片信封 / 21*27*11cm（每个袋子配2张雪梨纸）",
+        "platform_sku_id": "",
+        "price": "1.38"
+      }
+    ]
+  }
+}
