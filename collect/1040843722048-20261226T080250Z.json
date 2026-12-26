@@ -1,0 +1,225 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-26T08:02:50.485Z",
+  "product": {
+    "attributes": {
+      "主要下游平台": "速卖通,独立站,LAZADA,其他",
+      "主要销售地区": "其他",
+      "产地": "江西省",
+      "保质期": "其他",
+      "功能": "水果装饰、派对、婚礼用品",
+      "加印LOGO": "不可以",
+      "加工定制": "是",
+      "厚度": "合格",
+      "只数": "100支",
+      "尺寸": "13.5cm",
+      "是否有专利": "否",
+      "是否跨境出口专供货源": "是",
+      "有可授权的自有品牌": "是",
+      "毛重": "110g",
+      "箱装数量": "200包/箱",
+      "规格": "100支/包",
+      "货号": "02",
+      "进口": "否",
+      "适用对象": "通用",
+      "颜色": "抱蛋兔,紫耳兔,大脸兔,小白兔,长耳兔,混色兔,胡萝卜,复活节混合系列,小白兔胡萝卜,混合款,复活节蛋"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "部分SKU未读到采购价，请核对并补填各自价格。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "进口 否 保质期 其他 尺寸 13.5cm 厚度 合格 功能 水果装饰、派对、婚礼用品 货号 02 加印LOGO 不可以 加工定制 是 毛重 110g 适用对象 通用 箱装数量 200包/箱 只数 100支 价格段 5-8 产地 江西省 颜色 抱蛋兔,紫耳兔,大脸兔,小白兔,长耳兔,混色兔,胡萝卜,复活节混合系列,小白兔胡萝卜,混合款,复活节蛋 规格 100支/包 主要下游平台 速卖通,独立站,LAZADA,其他 主要销售地区 其他 有可授权的自有品牌 是 是否跨境出口专供货源 是 是否有专利 否",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01fMItfI1b15LHHjfVB_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01ic8qmO1b15LGw6kto_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FFBGfg1b15LCXMTSD_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FUIfEO1b15LHHiSgs_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01fk0KOs1b15LHf9Sgt_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01pZyXXf1b15LHic8ry_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01HxD9nL1b15LCXMwYZ_!!2221450163404-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://img.alicdn.com/imgextra/i2/6000000006837/O1CN01DYdEcy20NP2PQrCPF_!!6000000006837-2-gg_dtc.png",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dRDVo01b15LLF8SyF_!!2221450163404-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dRDVo01b15LLF8SyF_!!2221450163404-0-cib.jpg",
+      "https://img.alicdn.com/imgextra/i2/6000000006837/O1CN01DYdEcy20NP2PQrCPF_!!6000000006837-2-gg_dtc.png",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01fMItfI1b15LHHjfVB_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01ic8qmO1b15LGw6kto_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FFBGfg1b15LCXMTSD_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FUIfEO1b15LHHiSgs_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01fk0KOs1b15LHf9Sgt_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01pZyXXf1b15LHic8ry_!!2221450163404-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01HxD9nL1b15LCXMwYZ_!!2221450163404-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "抱蛋兔 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "紫耳兔 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "大脸兔 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "小白兔 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "长耳兔 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "混色兔 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "胡萝卜 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "复活节混合系列 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "小白兔胡萝卜 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "混合款 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "复活节蛋 / 100支/包",
+        "values": {
+          "depth": "20cm",
+          "height": "2cm",
+          "weight": "110g",
+          "width": "16cm"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_capture": {
+      "colors": [
+        "混合款"
+      ],
+      "dimension_label": "规格",
+      "option_label": "颜色",
+      "options": [
+        "混合款"
+      ]
+    },
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dRDVo01b15LLF8SyF_!!2221450163404-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "1040843722048",
+    "source_url": "https://detail.1688.com/offer/1040843722048.html",
+    "title": "现货水果签复活节创意混合兔子100支/包一次性水果签甜点装饰竹签",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "100支/包",
+          "颜色": "混合款"
+        },
+        "id": "dom:混合款 / 100支/包",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01dRDVo01b15LLF8SyF_!!2221450163404-0-cib.jpg",
+        "name": "混合款 / 100支/包",
+        "platform_sku_id": "",
+        "price": "7.8"
+      }
+    ]
+  }
+}
