@@ -1,0 +1,101 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-26T07:03:28.607Z",
+  "product": {
+    "attributes": {
+      "产品上市时间": "2026年春",
+      "产地": "义乌",
+      "加印LOGO": "不可以",
+      "加工定制": "否",
+      "是否有专利": "无",
+      "是否跨境出口专供货源": "否",
+      "是否进口": "否",
+      "规格": "包子模型【1个】,包子模型【2个】,包子模型【3个】",
+      "货号": "B382",
+      "适用送礼场合": "其他",
+      "风格": "民族风"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "是否进口 否 货号 B382 产地 义乌 适用送礼场合 其他 加印LOGO 不可以 加工定制 否 产品上市时间 2026年春 价格段 5元以内 是否有专利 无 规格 包子模型【1个】,包子模型【2个】,包子模型【3个】 是否跨境出口专供货源 否 风格 民族风",
+    "description_urls": [
+      "https://air.1688.com/app/channel-fe/distribution-work/distribution_advisor.html?messageId=9980c77e-f3f7-4da6-8556-98bc53381dd9&targetOrigin=https%3A%2F%2Fdetail.1688.com"
+    ],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01LlEPWPAyx3B37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Cle2pvi5YxC37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01kafEYVthjfF37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01NP42HefE1oD37MJM_!!2216408941155-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN010MwuHvo3u9L37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01cstYXNl3RUI37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QxdIMTDkkwL37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01mDWAAVjtqgG37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01T2MygDjRESE3FPpA_!!2216408941155-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN010MwuHvo3u9L37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01cstYXNl3RUI37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QxdIMTDkkwL37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01mDWAAVjtqgG37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01T2MygDjRESE3FPpA_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01LlEPWPAyx3B37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Cle2pvi5YxC37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01kafEYVthjfF37MJM_!!2216408941155-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01NP42HefE1oD37MJM_!!2216408941155-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "weight": "1200g"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_image_urls": [],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "1106245629165",
+    "source_url": "https://detail.1688.com/offer/1106245629165.html",
+    "title": "手工包子模具花样早餐包工具包子模具馒头菜包多功能面食面点工具",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "包子模型【1个】"
+        },
+        "id": "dom:包子模型【1个】",
+        "image_url": "",
+        "name": "包子模型【1个】",
+        "platform_sku_id": "",
+        "price": "0.7"
+      },
+      {
+        "attributes": {
+          "规格": "包子模型【2个】"
+        },
+        "id": "dom:包子模型【2个】",
+        "image_url": "",
+        "name": "包子模型【2个】",
+        "platform_sku_id": "",
+        "price": "1.4"
+      },
+      {
+        "attributes": {
+          "规格": "包子模型【3个】"
+        },
+        "id": "dom:包子模型【3个】",
+        "image_url": "",
+        "name": "包子模型【3个】",
+        "platform_sku_id": "",
+        "price": "2.1"
+      }
+    ],
+    "description_url": "https://air.1688.com/app/channel-fe/distribution-work/distribution_advisor.html?messageId=9980c77e-f3f7-4da6-8556-98bc53381dd9&targetOrigin=https%3A%2F%2Fdetail.1688.com"
+  }
+}
