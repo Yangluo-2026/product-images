@@ -1,0 +1,186 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-29T09:27:32.432Z",
+  "product": {
+    "attributes": {
+      "加工定制": "否",
+      "型号": "22",
+      "规格": "22油泵12V,22油泵24V,22静音油泵12V,22静音油泵24V,32油泵12V,32油泵24V,22油泵12V带2个卡子,22油泵24V带2个卡子"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "加工定制 否 型号 22 规格 22油泵12V,22油泵24V,22静音油泵12V,22静音油泵24V,32油泵12V,32油泵24V,22油泵12V带2个卡子,22油泵24V带2个卡子",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01uPFxFw28rdxhHgGI4_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01B0rrbS28rdxg703cg_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01WfqRNV28rdxgiLSY8_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QAvSxK28rdxdwIWEV_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01HKS7LK28rdxdvXOTW_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rbnQAv28rdxef7UAr_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01jkNm0K28rdxdwKCB5_!!2218378027986-0-cib.jpg?__r__=1723343295994"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01HKS7LK28rdxdvXOTW_!!2218378027986-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01HKS7LK28rdxdvXOTW_!!2218378027986-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01uPFxFw28rdxhHgGI4_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01B0rrbS28rdxg703cg_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01WfqRNV28rdxgiLSY8_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QAvSxK28rdxdwIWEV_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01HKS7LK28rdxdvXOTW_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rbnQAv28rdxef7UAr_!!2218378027986-0-cib.jpg?__r__=1723343295994",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01jkNm0K28rdxdwKCB5_!!2218378027986-0-cib.jpg?__r__=1723343295994"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "22油泵12V",
+        "values": {
+          "depth": "1cm",
+          "height": "1cm",
+          "weight": "1g",
+          "width": "1cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "22油泵24V",
+        "values": {
+          "depth": "1cm",
+          "height": "1cm",
+          "weight": "1g",
+          "width": "1cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "22静音油泵12V",
+        "values": {
+          "depth": "1cm",
+          "height": "1cm",
+          "weight": "1g",
+          "width": "1cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "22静音油泵24V",
+        "values": {
+          "depth": "1cm",
+          "height": "1cm",
+          "weight": "1g",
+          "width": "1cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "32油泵12V",
+        "values": {
+          "depth": "1cm",
+          "height": "1cm",
+          "weight": "1g",
+          "width": "1cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "32油泵24V",
+        "values": {
+          "depth": "1cm",
+          "height": "1cm",
+          "weight": "1g",
+          "width": "1cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "22油泵12V带2个卡子",
+        "values": {
+          "depth": "1cm",
+          "height": "1cm",
+          "weight": "1g",
+          "width": "1cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "22油泵24V带2个卡子",
+        "values": {
+          "depth": "1cm",
+          "height": "1cm",
+          "weight": "1g",
+          "width": "1cm"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_image_urls": [],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "823518175515",
+    "source_url": "https://detail.1688.com/offer/823518175515.html",
+    "title": "驻车加热器油泵222832油量电加热柴暖脉冲燃油静音静音节能即热式",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "22油泵12V"
+        },
+        "id": "dom:22油泵12V",
+        "image_url": "",
+        "name": "22油泵12V",
+        "platform_sku_id": "",
+        "price": "25"
+      },
+      {
+        "attributes": {
+          "规格": "22油泵24V"
+        },
+        "id": "dom:22油泵24V",
+        "image_url": "",
+        "name": "22油泵24V",
+        "platform_sku_id": "",
+        "price": "25"
+      },
+      {
+        "attributes": {
+          "规格": "22静音油泵12V"
+        },
+        "id": "dom:22静音油泵12V",
+        "image_url": "",
+        "name": "22静音油泵12V",
+        "platform_sku_id": "",
+        "price": "35"
+      },
+      {
+        "attributes": {
+          "规格": "22静音油泵24V"
+        },
+        "id": "dom:22静音油泵24V",
+        "image_url": "",
+        "name": "22静音油泵24V",
+        "platform_sku_id": "",
+        "price": "35"
+      }
+    ]
+  }
+}
