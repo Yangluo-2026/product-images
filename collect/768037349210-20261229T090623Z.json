@@ -1,0 +1,106 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-29T09:06:23.568Z",
+  "product": {
+    "attributes": {
+      "主要下游平台": "ebay,亚马逊,wish,速卖通,独立站,LAZADA",
+      "主要销售地区": "欧洲,南美,东南亚,北美,东北亚,中东",
+      "功率": "0（kVA）",
+      "加工定制": "是",
+      "加热器类型": "空气加热器",
+      "型号": "012",
+      "工作电压": "12v",
+      "抗电强度": "0",
+      "是否跨境出口专供货源": "是",
+      "温度范围": "-50-85",
+      "绝缘电阻": "0",
+      "规格": "单独 黑油泵,黑油泵+支架",
+      "订货号": "012",
+      "货号": "012",
+      "重量": "0.158（kg）"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "订货号 012 加工定制 是 货号 012 型号 012 功率 0（kVA） 温度范围 -50-85 重量 0.158（kg） 工作电压 12v 绝缘电阻 0 抗电强度 0 加热器类型 空气加热器 规格 单独 黑油泵,黑油泵+支架 主要下游平台 ebay,亚马逊,wish,速卖通,独立站,LAZADA 主要销售地区 欧洲,南美,东南亚,北美,东北亚,中东 是否跨境出口专供货源 是",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01J8YK6J2J8GRCHeu3x_!!2213135719376-0-cib.jpg?__r__=1708222850472",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rSr9w82J8GRGbd0ti_!!2213135719376-0-cib.jpg?__r__=1708222850473",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01gV1pz72J8GRBSRQwh_!!2213135719376-0-cib.jpg?__r__=1708222850473",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01WVFLaW2J8GRDh5cAo_!!2213135719376-0-cib.jpg?__r__=1708222850473",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01LqdBYx2J8GRDh6183_!!2213135719376-0-cib.jpg?__r__=1708222850473"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01J8YK6J2J8GRCHeu3x_!!2213135719376-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01P1o81e2J8GKIPFgks_!!2213135719376-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01gV1pz72J8GRBSRQwh_!!2213135719376-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01LqdBYx2J8GRDh6183_!!2213135719376-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rSr9w82J8GRGbd0ti_!!2213135719376-0-cib.jpg",
+      "https://img.alicdn.com/imgextra/i2/6000000006837/O1CN01DYdEcy20NP2PQrCPF_!!6000000006837-2-gg_dtc.png"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01J8YK6J2J8GRCHeu3x_!!2213135719376-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01P1o81e2J8GKIPFgks_!!2213135719376-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01gV1pz72J8GRBSRQwh_!!2213135719376-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01LqdBYx2J8GRDh6183_!!2213135719376-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rSr9w82J8GRGbd0ti_!!2213135719376-0-cib.jpg",
+      "https://img.alicdn.com/imgextra/i2/6000000006837/O1CN01DYdEcy20NP2PQrCPF_!!6000000006837-2-gg_dtc.png",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01J8YK6J2J8GRCHeu3x_!!2213135719376-0-cib.jpg?__r__=1708222850472",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rSr9w82J8GRGbd0ti_!!2213135719376-0-cib.jpg?__r__=1708222850473",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01gV1pz72J8GRBSRQwh_!!2213135719376-0-cib.jpg?__r__=1708222850473",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01WVFLaW2J8GRDh5cAo_!!2213135719376-0-cib.jpg?__r__=1708222850473",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01LqdBYx2J8GRDh6183_!!2213135719376-0-cib.jpg?__r__=1708222850473"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "单独 黑油泵",
+        "values": {
+          "weight": "210g"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黑油泵+支架",
+        "values": {
+          "weight": "245g"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_image_urls": [],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "768037349210",
+    "source_url": "https://detail.1688.com/offer/768037349210.html",
+    "title": "跨境厂家Webasto驻车加热器12V/24V油泵电磁静音脉冲油泵支架套装",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "单独 黑油泵"
+        },
+        "id": "dom:单独 黑油泵",
+        "image_url": "",
+        "name": "单独 黑油泵",
+        "platform_sku_id": "",
+        "price": "22"
+      },
+      {
+        "attributes": {
+          "规格": "黑油泵+支架"
+        },
+        "id": "dom:黑油泵+支架",
+        "image_url": "",
+        "name": "黑油泵+支架",
+        "platform_sku_id": "",
+        "price": "23"
+      }
+    ]
+  }
+}
