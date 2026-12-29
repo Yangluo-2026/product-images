@@ -1,0 +1,91 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-29T09:29:45.128Z",
+  "product": {
+    "attributes": {
+      "主要下游平台": "ebay,亚马逊,wish,速卖通,独立站,LAZADA,其他",
+      "主要销售地区": "非洲,欧洲,南美,东南亚,北美,东北亚,中东,其他",
+      "加工定制": "否",
+      "加热器类型": "空气加热器",
+      "型号": "YBTZ",
+      "外形尺寸": "0.138*0.035*0.04（m）",
+      "是否跨境出口专供货源": "是",
+      "用途": "驻车加热器油泵配件更换",
+      "规格": "12V-22ml黑头油泵+油泵套,24V-22ml绿头油泵+油泵套,12V-22ml黑头油泵,24V-22ml绿头油泵,油泵套",
+      "订货号": "YBTZ",
+      "货号": "YBTZ",
+      "重量": "0.275（kg）"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "订货号 YBTZ 加工定制 否 货号 YBTZ 型号 YBTZ 外形尺寸 0.138*0.035*0.04（m） 重量 0.275（kg） 用途 驻车加热器油泵配件更换 加热器类型 空气加热器 规格 12V-22ml黑头油泵+油泵套,24V-22ml绿头油泵+油泵套,12V-22ml黑头油泵,24V-22ml绿头油泵,油泵套 主要下游平台 ebay,亚马逊,wish,速卖通,独立站,LAZADA,其他 主要销售地区 非洲,欧洲,南美,东南亚,北美,东北亚,中东,其他 是否跨境出口专供货源 是",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01XyRORf20bb1kVg35Y_!!2215875306868-0-cib.jpg?__r__=1686189557186",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01UWRK0L20bb1nE50KN_!!2215875306868-0-cib.jpg?__r__=1686189557187",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01biAwrH20bb1hklwdy_!!2215875306868-0-cib.jpg?__r__=1686189557187",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01wfSE5K20bb1do5qR2_!!2215875306868-0-cib.jpg?__r__=1686189557187",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01biO1vQ20bb1j4dqoi_!!2215875306868-0-cib.jpg?__r__=1686189557187"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01kgtJdU20bb1i2QZmi_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN0101BKNK20bb1Z3uAdp_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01mkXD9q20bb1i2Q2XH_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01tWprmM20bb1ml7pP5_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QJMqJK20bb1j3iJcx_!!2215875306868-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01kgtJdU20bb1i2QZmi_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN0101BKNK20bb1Z3uAdp_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01mkXD9q20bb1i2Q2XH_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01tWprmM20bb1ml7pP5_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QJMqJK20bb1j3iJcx_!!2215875306868-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01XyRORf20bb1kVg35Y_!!2215875306868-0-cib.jpg?__r__=1686189557186",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01UWRK0L20bb1nE50KN_!!2215875306868-0-cib.jpg?__r__=1686189557187",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01biAwrH20bb1hklwdy_!!2215875306868-0-cib.jpg?__r__=1686189557187",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01wfSE5K20bb1do5qR2_!!2215875306868-0-cib.jpg?__r__=1686189557187",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01biO1vQ20bb1j4dqoi_!!2215875306868-0-cib.jpg?__r__=1686189557187"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "weight": "275g"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_image_urls": [],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "723117569163",
+    "source_url": "https://detail.1688.com/offer/723117569163.html",
+    "title": "5KW驻车加热器油泵12v-22ml输送柴油电子脉冲计量电磁燃油泵配件",
+    "variants": [
+      {
+        "attributes": {
+          "规格": "12V-22ml黑头油泵+油泵套"
+        },
+        "id": "dom:12V-22ml黑头油泵+油泵套",
+        "image_url": "",
+        "name": "12V-22ml黑头油泵+油泵套",
+        "platform_sku_id": "",
+        "price": "25"
+      },
+      {
+        "attributes": {
+          "规格": "24V-22ml绿头油泵+油泵套"
+        },
+        "id": "dom:24V-22ml绿头油泵+油泵套",
+        "image_url": "",
+        "name": "24V-22ml绿头油泵+油泵套",
+        "platform_sku_id": "",
+        "price": "25"
+      }
+    ]
+  }
+}
