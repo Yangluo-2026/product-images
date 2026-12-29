@@ -1,0 +1,135 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-29T01:18:08.206Z",
+  "product": {
+    "attributes": {
+      "产品上市时间": "2026年春",
+      "加印LOGO": "不可以",
+      "加工定制": "否",
+      "包装": "纸盒",
+      "包装规格": "单个",
+      "品牌": "-",
+      "图案": "纯色",
+      "套装": "单杯",
+      "容量": "350ml",
+      "尺寸(高度、口径)": "10 杯子附件 其它 是否支持订制 否",
+      "工艺": "彩绘",
+      "形状": "圆形",
+      "微波炉": "不可用",
+      "是否IP授权": "否",
+      "是否属于礼品": "否",
+      "是否手工": "否",
+      "是否支持订制": "否",
+      "是否有专利": "无",
+      "是否跨境出口专供货源": "否",
+      "是否进口": "否",
+      "杯子附件": "其它",
+      "版权": "无",
+      "结构": "单层",
+      "货号": "260626004",
+      "贸易属性": "内贸",
+      "适用人群": "通用",
+      "适用场所": "家用",
+      "适用对象": "通用",
+      "适用送礼对象": "女士,男士,儿童,情侣,同事,朋友",
+      "重量": "298",
+      "颜色": "直筒,大肚"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "部分SKU未读到采购价，请核对并补填各自价格。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "品牌 - 是否进口 否 货号 260626004 加印LOGO 不可以 结构 单层 适用场所 家用 适用对象 通用 图案 纯色 微波炉 不可用 形状 圆形 重量 298 适用人群 通用 贸易属性 内贸 适用送礼对象 女士,男士,儿童,情侣,同事,朋友 包装 纸盒 产品上市时间 2026年春 套装 单杯 包装规格 单个 价格段 5元以内价格段 加工定制 否 尺寸(高度、口径) 10 杯子附件 其它 是否支持订制 否 是否有专利 无 颜色 直筒,大肚 容量 350ml 是否跨境出口专供货源 否 是否属于礼品 否 版权 无 是否手工 否 工艺 彩绘 是否IP授权 否",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01xcihns1u4jDA5acMC_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01C2eoJg1u4jD9EgnFX_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Ch4r9Y1u4jD9SaOlI_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN014mbt6G1u4jD9EhKWL_!!2552885984-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN010j9SK01u4jD9blbZT_!!2552885984-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN010j9SK01u4jD9blbZT_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN0112GJjG1u4jD9j8Gil_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01xcihns1u4jDA5acMC_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01C2eoJg1u4jD9EgnFX_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Ch4r9Y1u4jD9SaOlI_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN014mbt6G1u4jD9EhKWL_!!2552885984-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "直筒 / 350ml",
+        "values": {
+          "depth": "12cm",
+          "height": "9.50cm",
+          "weight": "298g",
+          "width": "8.50cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "大肚 / 350ml",
+        "values": {
+          "depth": "12cm",
+          "height": "9.50cm",
+          "weight": "291g",
+          "width": "8.50cm"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_capture": {
+      "colors": [
+        "直筒",
+        "大肚"
+      ],
+      "dimension_label": "容量",
+      "option_label": "颜色",
+      "options": [
+        "直筒",
+        "大肚"
+      ]
+    },
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN010j9SK01u4jD9blbZT_!!2552885984-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN0112GJjG1u4jD9j8Gil_!!2552885984-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "1068229256144",
+    "source_url": "https://detail.1688.com/offer/1068229256144.html",
+    "title": "白瓷米白马克杯咖啡陶瓷家用早餐牛奶杯咖啡杯",
+    "variants": [
+      {
+        "attributes": {
+          "容量": "350ml",
+          "颜色": "直筒"
+        },
+        "id": "dom:直筒 / 350ml",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN010j9SK01u4jD9blbZT_!!2552885984-0-cib.jpg",
+        "name": "直筒 / 350ml",
+        "platform_sku_id": "",
+        "price": "1.72"
+      },
+      {
+        "attributes": {
+          "容量": "350ml",
+          "颜色": "大肚"
+        },
+        "id": "dom:大肚 / 350ml",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN0112GJjG1u4jD9j8Gil_!!2552885984-0-cib.jpg",
+        "name": "大肚 / 350ml",
+        "platform_sku_id": "",
+        "price": "1.72"
+      }
+    ]
+  }
+}
