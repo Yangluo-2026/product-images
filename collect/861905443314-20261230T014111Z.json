@@ -1,0 +1,122 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-30T01:41:11.216Z",
+  "product": {
+    "attributes": {
+      "品牌": "兴程",
+      "是否跨境出口专供货源": "是",
+      "颜色": "12V通用柴暖 油泵,24V通用柴暖 油泵,12V通用柴暖 油泵+插口线,24V通用柴暖 油泵+插口线"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "品牌 兴程 是否跨境出口专供货源 是 颜色 12V通用柴暖 油泵,24V通用柴暖 油泵,12V通用柴暖 油泵+插口线,24V通用柴暖 油泵+插口线",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN012vUJj928RzopRb9IE_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YlJtgz28RzowWCgJw_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01aEVdML28RzoyPl25m_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dIlkrn28RzowpTpTg_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01qYbIKj28RzoysvdXk_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01tRCQHp28Rzotm4BJa_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01b46dh928RzoyswJ9r_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YyBbxr28RztobpdDV_!!2217137117930-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01e2MvCf28RzovxV5vt_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01v6xZvz28RzougsG5x_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01wEIs2528Rzoxthqkx_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01uvOhQ428RzovxRsLq_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QxEXs028Rzotm0kyT_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01VRYrA028Rzotlzx5z_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YyBbxr28RztobpdDV_!!2217137117930-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QxEXs028Rzotm0kyT_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01VRYrA028Rzotlzx5z_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01e2MvCf28RzovxV5vt_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01v6xZvz28RzougsG5x_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01wEIs2528Rzoxthqkx_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01uvOhQ428RzovxRsLq_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YyBbxr28RztobpdDV_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN012vUJj928RzopRb9IE_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YlJtgz28RzowWCgJw_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01aEVdML28RzoyPl25m_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dIlkrn28RzowpTpTg_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01qYbIKj28RzoysvdXk_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01tRCQHp28Rzotm4BJa_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01b46dh928RzoyswJ9r_!!2217137117930-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "12V通用柴暖 油泵",
+        "values": {
+          "weight": "150g"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "24V通用柴暖 油泵",
+        "values": {
+          "weight": "150g"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "12V通用柴暖 油泵+插口线",
+        "values": {
+          "weight": "160g"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "24V通用柴暖 油泵+插口线",
+        "values": {
+          "weight": "160g"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01QxEXs028Rzotm0kyT_!!2217137117930-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01VRYrA028Rzotlzx5z_!!2217137117930-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "861905443314",
+    "source_url": "https://detail.1688.com/offer/861905443314.html",
+    "title": "柴暖油泵12V24V气暖脉冲泵静音采暖暖风机汽暖驻车加热器配件大全",
+    "variants": [
+      {
+        "attributes": {
+          "颜色": "12V通用柴暖 油泵"
+        },
+        "id": "dom:12V通用柴暖 油泵",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01QxEXs028Rzotm0kyT_!!2217137117930-0-cib.jpg",
+        "name": "12V通用柴暖 油泵",
+        "platform_sku_id": "",
+        "price": "18.9"
+      },
+      {
+        "attributes": {
+          "颜色": "24V通用柴暖 油泵"
+        },
+        "id": "dom:24V通用柴暖 油泵",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01VRYrA028Rzotlzx5z_!!2217137117930-0-cib.jpg",
+        "name": "24V通用柴暖 油泵",
+        "platform_sku_id": "",
+        "price": "18.9"
+      }
+    ]
+  }
+}
