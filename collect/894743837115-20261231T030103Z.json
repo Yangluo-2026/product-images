@@ -1,0 +1,978 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2026-12-31T03:01:03.936Z",
+  "product": {
+    "attributes": {
+      "主要下游平台": "ebay,亚马逊,wish,速卖通,独立站,LAZADA,其他",
+      "主要销售地区": "非洲,欧洲,南美,东南亚,北美,东北亚,中东,其他",
+      "产品上市时间": "2025年春",
+      "产品质量等级": "优等品",
+      "加印LOGO": "可以",
+      "加工定制": "是",
+      "包装": "纸盒",
+      "包装规格": "单个",
+      "厚度": "-",
+      "品牌": "金瑞",
+      "图案": "花卉",
+      "套装": "单杯",
+      "容量": "150ML,250ML,350ML",
+      "密封性": "-",
+      "尺寸(高度、口径)": "/ 杯子附件 有手柄 是否支持订制 是",
+      "形状": "不规则形",
+      "是否IP授权": "否",
+      "是否属于礼品": "是，个人礼品",
+      "是否手工": "半手工",
+      "是否支持订制": "是",
+      "是否有专利": "无",
+      "是否跨境出口专供货源": "是",
+      "是否进口": "否",
+      "有可授权的自有品牌": "否",
+      "杯子附件": "有手柄",
+      "杯盖类型": "直饮盖",
+      "样式": "无柄无盖",
+      "版权": "无",
+      "耐热性": "耐高温",
+      "货号": "干花双层杯",
+      "贸易属性": "内贸",
+      "送礼用途": "积分换购礼品,商务送礼,商务礼品,广告礼品,促销赠品,会议礼品,广告促销,福利礼品,节庆送礼,节庆礼品,嘉奖纪念,会议送礼,公关礼品,其他",
+      "适用人群": "成人",
+      "适用场所": "家用",
+      "适用对象": "通用",
+      "适用节日": "圣诞节,情人节,春节,父亲节,母亲节,教师节,元旦,七夕,万圣节,复活节,国庆节,儿童节,妇女节,其他",
+      "适用送礼关系": "晚辈,情侣,夫妻,同事,朋友,长辈,孩子,同学,恩师,其他",
+      "适用送礼场合": "婚庆,生日,圣诞节,情人节,春节,父亲节,母亲节,感恩节,满月,旅游纪念,节日,毕业,乔迁,展销会,广告促销,员工福利,周年庆典,派对聚会,商务馈赠,开业典礼,颁奖纪念,公关策划,探病慰问,其他",
+      "适用送礼对象": "朋友",
+      "重量": "/",
+      "颜色": "粉白-满天星,永生花,白黄紫-妖姬,蓝色-妖姬,蓝粉-妖姬,白绿-妖姬,黄蓝粉-妖姬,白紫绿-妖姬,蓝白-满天星,黄粉紫-满天星,五彩-满天星,白粉-妖姬,羽毛,蓝紫粉-满天星,清新粉-妖姬,紫色-妖姬,墨蓝-妖姬,黄色-妖姬,干花杯（白绣花-粉满天星）,橙粉紫-满天星,白蓝紫-妖姬,少女粉-妖姬,清新粉绿-妖姬,松针干花杯,黄粉青-妖姬,玫红-妖姬,白粉绿-妖姬,粉绿-妖姬,清新蓝粉-妖姬,黄粉绿-妖姬,清新白粉绿-妖姬,粉色-妖姬,黄粉绿-满天星,亮片双层杯,黄紫-满天星,雪花双层玻璃杯,紫绿-妖姬",
+      "风格": "现代简约"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "部分SKU未读到采购价，请核对并补填各自价格。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "品牌 金瑞 风格 现代简约 是否进口 否 加印LOGO 可以 货号 干花双层杯 适用场所 家用 适用对象 通用 图案 花卉 形状 不规则形 重量 / 适用人群 成人 贸易属性 内贸 适用送礼对象 朋友 适用送礼场合 婚庆,生日,圣诞节,情人节,春节,父亲节,母亲节,感恩节,满月,旅游纪念,节日,毕业,乔迁,展销会,广告促销,员工福利,周年庆典,派对聚会,商务馈赠,开业典礼,颁奖纪念,公关策划,探病慰问,其他 送礼用途 积分换购礼品,商务送礼,商务礼品,广告礼品,促销赠品,会议礼品,广告促销,福利礼品,节庆送礼,节庆礼品,嘉奖纪念,会议送礼,公关礼品,其他 包装 纸盒 产品上市时间 2025年春 套装 单杯 包装规格 单个 价格段 5-10元 加工定制 是 尺寸(高度、口径) / 杯子附件 有手柄 是否支持订制 是 是否有专利 无 颜色 粉白-满天星,永生花,白黄紫-妖姬,蓝色-妖姬,蓝粉-妖姬,白绿-妖姬,黄蓝粉-妖姬,白紫绿-妖姬,蓝白-满天星,黄粉紫-满天星,五彩-满天星,白粉-妖姬,羽毛,蓝紫粉-满天星,清新粉-妖姬,紫色-妖姬,墨蓝-妖姬,黄色-妖姬,干花杯（白绣花-粉满天星）,橙粉紫-满天星,白蓝紫-妖姬,少女粉-妖姬,清新粉绿-妖姬,松针干花杯,黄粉青-妖姬,玫红-妖姬,白粉绿-妖姬,粉绿-妖姬,清新蓝粉-妖姬,黄粉绿-妖姬,清新白粉绿-妖姬,粉色-妖姬,黄粉绿-满天星,亮片双层杯,黄紫-满天星,雪花双层玻璃杯,紫绿-妖姬 容量 150ML,250ML,350ML 主要下游平台 ebay,亚马逊,wish,速卖通,独立站,LAZADA,其他 主要销售地区 非洲,欧洲,南美,东南亚,北美,东北亚,中东,其他 有可授权的自有品牌 否 产品质量等级 优等品 是否跨境出口专供货源 是 适用送礼关系 晚辈,情侣,夫妻,同事,朋友,长辈,孩子,同学,恩师,其他 适用节日 圣诞节,情人节,春节,父亲节,母亲节,教师节,元旦,七夕,万圣节,复活节,国庆节,儿童节,妇女节,其他 是否属于礼品 是，个人礼品 版权 无 样式 无柄无盖 密封性 - 厚度 - 是否手工 半手工 耐热性 耐高温 是否IP授权 否 杯盖类型 直饮盖",
+    "description_urls": [],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01jOtSjG2EdLLlyrubt_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YycFv32EdLLjE3Dqd_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Od5pVH2EdLLl8TWcc_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01M9YyqO2EdLLlAoc9b_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01yY09ll2EdLLexE26A_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IzZfAx2EdLLlKixWe_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01BtCYEN2EdLLexCcku_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01GBcFeu2EdLLlKiDlM_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01fYbH5D2EdLLmAPYw7_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01aTohmj2EdLLlKmB75_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01EstiD82EdLLnW3mQw_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01RbtbQI2EdLLlyppjz_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Hjfz2W2EdLLlKluUF_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01K6zYhc2EdLLexF2U0_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01OtTCkH2EdLLkwubIU_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN014bumXM2EdLLlAqI98_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01PYUXNm2EdLLmcYjVO_!!2216796128767-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01DGQeTV2EdLLex83iO_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01DyhS112EdLLl8O1Ir_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN017mou6M2EdLLmAK3gX_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN019GVr4V2EdLLjDx2uo_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FTEmqJ2EdLLkwppj0_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YT2yKF2EdLLexSw2T_!!2216796128767-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YT2yKF2EdLLexSw2T_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01gm9MgL2EdLLlB2Rg7_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01DGQeTV2EdLLex83iO_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01DyhS112EdLLl8O1Ir_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN017mou6M2EdLLmAK3gX_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN019GVr4V2EdLLjDx2uo_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01FTEmqJ2EdLLkwppj0_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01jOtSjG2EdLLlyrubt_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YycFv32EdLLjE3Dqd_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Od5pVH2EdLLl8TWcc_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01M9YyqO2EdLLlAoc9b_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01yY09ll2EdLLexE26A_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01IzZfAx2EdLLlKixWe_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01BtCYEN2EdLLexCcku_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01GBcFeu2EdLLlKiDlM_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01fYbH5D2EdLLmAPYw7_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01aTohmj2EdLLlKmB75_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01EstiD82EdLLnW3mQw_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01RbtbQI2EdLLlyppjz_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01Hjfz2W2EdLLlKluUF_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01K6zYhc2EdLLexF2U0_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01OtTCkH2EdLLkwubIU_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN014bumXM2EdLLlAqI98_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01PYUXNm2EdLLmcYjVO_!!2216796128767-0-cib.jpg"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "粉白-满天星 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "粉白-满天星 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "粉白-满天星 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "永生花 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "永生花 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "永生花 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白黄紫-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白黄紫-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白黄紫-妖姬 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝色-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝色-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝色-妖姬 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝粉-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝粉-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝粉-妖姬 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白绿-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白绿-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白绿-妖姬 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄蓝粉-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄蓝粉-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄蓝粉-妖姬 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白紫绿-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白紫绿-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白紫绿-妖姬 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝白-满天星 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝白-满天星 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝白-满天星 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄粉紫-满天星 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄粉紫-满天星 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄粉紫-满天星 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "五彩-满天星 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "五彩-满天星 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "五彩-满天星 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白粉-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白粉-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白粉-妖姬 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "羽毛 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "羽毛 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "羽毛 / 350ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "140g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "蓝紫粉-满天星 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "清新粉-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "紫色-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "墨蓝-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄色-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "干花杯（白绣花-粉满天星） / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "橙粉紫-满天星 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白蓝紫-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "少女粉-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "清新粉绿-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "松针干花杯 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄粉青-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "玫红-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "白粉绿-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "粉绿-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "清新蓝粉-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄粉绿-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "清新白粉绿-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "粉色-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄粉绿-满天星 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "亮片双层杯 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "黄紫-满天星 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "雪花双层玻璃杯 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "紫绿-妖姬 / 150ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "120g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      },
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "sku",
+        "spec_name": "紫绿-妖姬 / 250ML",
+        "values": {
+          "depth": "10cm",
+          "height": "12cm",
+          "weight": "130g",
+          "width": "11cm"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_capture": {
+      "colors": [
+        "粉白-满天星",
+        "永生花",
+        "白黄紫-妖姬",
+        "蓝色-妖姬",
+        "蓝粉-妖姬",
+        "白绿-妖姬"
+      ],
+      "dimension_label": "容量",
+      "option_label": "颜色",
+      "options": [
+        "粉白-满天星",
+        "永生花",
+        "白黄紫-妖姬",
+        "蓝色-妖姬",
+        "蓝粉-妖姬",
+        "白绿-妖姬"
+      ]
+    },
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01YT2yKF2EdLLexSw2T_!!2216796128767-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01gm9MgL2EdLLlB2Rg7_!!2216796128767-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "894743837115",
+    "source_url": "https://detail.1688.com/offer/894743837115.html",
+    "title": "跨境批发真花双层玻璃杯高颜值高硼硅玻璃茶杯网红带把双层真花杯",
+    "variants": [
+      {
+        "attributes": {
+          "容量": "150ML",
+          "颜色": "粉白-满天星"
+        },
+        "id": "dom:粉白-满天星 / 150ML",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01YT2yKF2EdLLexSw2T_!!2216796128767-0-cib.jpg",
+        "name": "粉白-满天星 / 150ML",
+        "platform_sku_id": "",
+        "price": "3.84"
+      },
+      {
+        "attributes": {
+          "容量": "250ML",
+          "颜色": "粉白-满天星"
+        },
+        "id": "dom:粉白-满天星 / 250ML",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01YT2yKF2EdLLexSw2T_!!2216796128767-0-cib.jpg",
+        "name": "粉白-满天星 / 250ML",
+        "platform_sku_id": "",
+        "price": "5.94"
+      },
+      {
+        "attributes": {
+          "容量": "350ML",
+          "颜色": "粉白-满天星"
+        },
+        "id": "dom:粉白-满天星 / 350ML",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01YT2yKF2EdLLexSw2T_!!2216796128767-0-cib.jpg",
+        "name": "粉白-满天星 / 350ML",
+        "platform_sku_id": "",
+        "price": "6.54"
+      },
+      {
+        "attributes": {
+          "容量": "150ML",
+          "颜色": "永生花"
+        },
+        "id": "dom:永生花 / 150ML",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01gm9MgL2EdLLlB2Rg7_!!2216796128767-0-cib.jpg",
+        "name": "永生花 / 150ML",
+        "platform_sku_id": "",
+        "price": "3.84"
+      },
+      {
+        "attributes": {
+          "容量": "250ML",
+          "颜色": "永生花"
+        },
+        "id": "dom:永生花 / 250ML",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01gm9MgL2EdLLlB2Rg7_!!2216796128767-0-cib.jpg",
+        "name": "永生花 / 250ML",
+        "platform_sku_id": "",
+        "price": "5.94"
+      },
+      {
+        "attributes": {
+          "容量": "350ML",
+          "颜色": "永生花"
+        },
+        "id": "dom:永生花 / 350ML",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01gm9MgL2EdLLlB2Rg7_!!2216796128767-0-cib.jpg",
+        "name": "永生花 / 350ML",
+        "platform_sku_id": "",
+        "price": "6.54"
+      }
+    ]
+  }
+}
