@@ -1,0 +1,82 @@
+{
+  "source": "jewel-collector-extension",
+  "version": "1.1.1",
+  "collected_at": "2027-01-02T06:31:31.761Z",
+  "product": {
+    "attributes": {
+      "内文纸张克重": "100（g）",
+      "内文纸张页数": "200页-300页（含）（张）",
+      "内页布局": "横线",
+      "包装种类": "基础包装",
+      "厚度": "24mm",
+      "封面颜色": "粉花瓣小猫-加厚彩页方块",
+      "货号": "小方块彩页平摊本-粉色花瓣小白猫",
+      "适用场景": "通用"
+    },
+    "collection_notes": [
+      "部分规格由页面可见行读取，尚无真实1688 SKU ID；请核对价格与图片，并使用商品ID加规格序号或补采集SKU ID。",
+      "包装重量尺寸和销售规格需人工确认；页面未加载的详情不会被推测补齐。"
+    ],
+    "description": "封面颜色 粉花瓣小猫-加厚彩页方块 货号 小方块彩页平摊本-粉色花瓣小白猫 内文纸张克重 100（g） 内文纸张页数 200页-300页（含）（张） 内页布局 横线 厚度 24mm 适用场景 通用 包装种类 基础包装",
+    "description_urls": [
+      "https://air.1688.com/app/channel-fe/distribution-work/distribution_advisor.html?messageId=cf25f353-c979-464f-8f4c-c6772ca71232&targetOrigin=https%3A%2F%2Fdetail.1688.com"
+    ],
+    "detail_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01sSGbSi9BYeB1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dIpAeRqokzB1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN019Jqfb7vVldJ1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rXHgSwMEX4B1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01vFdL1werrEK1chua_!!2218461186687-0-cib.jpg"
+    ],
+    "gallery_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01sSGbSi9BYeB1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN019Jqfb7vVldJ1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dIpAeRqokzB1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rXHgSwMEX4B1chua_!!2218461186687-0-cib.jpg",
+      "https://img.alicdn.com/imgextra/i2/6000000006837/O1CN01DYdEcy20NP2PQrCPF_!!6000000006837-2-gg_dtc.png",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01vFdL1werrEK1chua_!!2218461186687-0-cib.jpg"
+    ],
+    "image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01vFdL1werrEK1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01sSGbSi9BYeB1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN019Jqfb7vVldJ1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01dIpAeRqokzB1chua_!!2218461186687-0-cib.jpg",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01rXHgSwMEX4B1chua_!!2218461186687-0-cib.jpg",
+      "https://img.alicdn.com/imgextra/i2/6000000006837/O1CN01DYdEcy20NP2PQrCPF_!!6000000006837-2-gg_dtc.png"
+    ],
+    "packaging": [
+      {
+        "evidence": "1688包装信息/商品件重尺",
+        "scope": "product",
+        "values": {
+          "depth": "10.50cm",
+          "height": "2.40cm",
+          "weight": "215g",
+          "width": "10.50cm"
+        },
+        "weight_basis": "unspecified"
+      }
+    ],
+    "sku_image_urls": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01vFdL1werrEK1chua_!!2218461186687-0-cib.jpg"
+    ],
+    "source": "1688",
+    "source_category": "",
+    "source_id": "1105131257036",
+    "source_url": "https://detail.1688.com/offer/1105131257036.html",
+    "title": "粉花瓣小猫便签本可撕平摊本子高颜值方块本记事本少女学生手账本",
+    "variants": [
+      {
+        "attributes": {
+          "封面颜色": "粉花瓣小猫-加厚彩页方块"
+        },
+        "id": "dom:粉花瓣小猫-加厚彩页方块",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01vFdL1werrEK1chua_!!2218461186687-0-cib.jpg",
+        "name": "粉花瓣小猫-加厚彩页方块",
+        "platform_sku_id": "",
+        "price": "5"
+      }
+    ],
+    "description_url": "https://air.1688.com/app/channel-fe/distribution-work/distribution_advisor.html?messageId=cf25f353-c979-464f-8f4c-c6772ca71232&targetOrigin=https%3A%2F%2Fdetail.1688.com"
+  }
+}
